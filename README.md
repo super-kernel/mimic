@@ -136,7 +136,7 @@ Community
 
 ## Documentation
 
-The developer documentation describes the drivers, the cache and its fingerprint, the stream fallback, writing a transformation, and the diagnostics utility, with complete examples: [SuperKernel Mimic](https://github.com/super-kernel/.github/blob/main/docs/components/mimic.md).
+The developer documentation describes the drivers, the cache and its fingerprint, the stream fallback, writing a transformation, and the diagnostics utility, with complete examples: [SuperKernel Mimic](https://github.com/super-kernel/.github/blob/main/docs/en/components/mimic.md).
 
 ## License
 
