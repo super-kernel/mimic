@@ -136,7 +136,7 @@ Community
 
 ## 文档
 
-开发者文档介绍了驱动、缓存及其指纹、流回退、如何编写转换以及诊断工具，并附有完整示例：[SuperKernel Mimic](https://github.com/super-kernel/.github/blob/main/docs/components/mimic.zh-CN.md)。
+开发者文档介绍了驱动、缓存及其指纹、流回退、如何编写转换以及诊断工具，并附有完整示例：[SuperKernel Mimic](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/mimic.md)。
 
 ## 许可证
 
