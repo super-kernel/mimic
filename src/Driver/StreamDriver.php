@@ -8,6 +8,7 @@ use RuntimeException;
 use SuperKernel\Mimic\Contract\MimicDriverInterface;
 use SuperKernel\Mimic\Contract\MutatorInterface;
 use SuperKernel\Mimic\Source\SourceFile;
+use Throwable;
 
 use function hash;
 use function in_array;
@@ -23,6 +24,10 @@ final class StreamDriver implements MimicDriverInterface
     {
     }
 
+    /**
+     * @throws Throwable        When source transformation fails; the original failure propagates unchanged
+     * @throws RuntimeException When the mimic stream protocol cannot be registered or another library registered it
+     */
     public function prepare(SourceFile $source): string
     {
         $code = $this->mutator->mutate($source->code, $source->path);

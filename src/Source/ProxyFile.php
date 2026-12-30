@@ -34,7 +34,11 @@ use function substr;
 use function uniqid;
 use function unlink;
 
-/** Owns a proxy's address, cache fingerprint, and atomic publication. */
+/**
+ * Owns a proxy's address, cache fingerprint, and atomic publication for FileDriver.
+ *
+ * @internal
+ */
 final readonly class ProxyFile
 {
     private const string HEADER_PREFIX = '<?php // mimic-cache-sha256: ';
