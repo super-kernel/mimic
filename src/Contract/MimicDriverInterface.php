@@ -8,6 +8,11 @@ use RuntimeException;
 use SuperKernel\Mimic\Source\SourceFile;
 use Throwable;
 
+/**
+ * Turns a source file into a path from which PHP can load its transformed code.
+ *
+ * MimicFactory selects the bundled FileDriver or StreamDriver; a driver of your own implements this interface.
+ */
 interface MimicDriverInterface
 {
     /**
