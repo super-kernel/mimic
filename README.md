@@ -104,7 +104,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/edition.php
+skernel php bin/edition.php
 ```
 
 It prints:
