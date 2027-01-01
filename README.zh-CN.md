@@ -104,7 +104,7 @@ echo Edition::NAME, PHP_EOL;
 
 ```bash
 skernel build
-php bin/edition.php
+skernel php bin/edition.php
 ```
 
 它会打印：
